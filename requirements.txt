@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+streamlit
+mariadb
+ollama
+chromadb
+sentence-transformers
